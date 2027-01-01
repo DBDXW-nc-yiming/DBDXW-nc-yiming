@@ -1,6 +1,11 @@
 <img width="100%" src="./assets/forest-song.webp" alt="林间有歌 · 暮色中的湖畔小屋和弹吉他的身影">
 
-<img align="right" width="32%" src="./assets/field-notes.webp" alt="翠鸟停在画有植物的野外记录本上">
+<picture>
+  <source media="(max-width: 349px)" srcset="./assets/field-notes.webp" width="24">
+  <source media="(max-width: 389px)" srcset="./assets/field-notes.webp" width="52">
+  <source media="(max-width: 439px)" srcset="./assets/field-notes.webp" width="22%">
+  <img align="right" width="32%" src="./assets/field-notes.webp" alt="翠鸟停在画有植物的野外记录本上">
+</picture>
 
 🍺 &nbsp;**大冰的小屋南昌分舵掌柜**
 
